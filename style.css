@@ -1,0 +1,1215 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+
+    background:
+    linear-gradient(
+        180deg,
+        #081120 0%,
+        #0d1b33 35%,
+        #13294b 70%,
+        #081120 100%
+    );
+
+    color:#222;
+
+    overflow-x:hidden;
+}
+
+/* ==========================
+   REVISTA
+========================== */
+
+.magazine-section{
+
+    padding:100px 20px;
+
+    text-align:center;
+}
+
+.magazine-section h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:4rem;
+
+    color:#8fd3ff;
+
+    margin-bottom:40px;
+}
+
+#flipbook{
+
+    width:900px;
+    height:600px;
+
+    margin:auto;
+}
+
+.page{
+
+    background:white;
+
+    padding:40px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 0 20px rgba(0,0,0,.1);
+}
+
+.page h2{
+
+    color:#ff5d9e;
+
+    margin-bottom:20px;
+}
+
+.page p{
+
+    line-height:1.8;
+}
+
+.portada,
+.contraportada{
+
+    background:
+    linear-gradient(
+    135deg,
+    #102040,
+    #1f3b73
+    );
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+}
+
+.portada h1,
+.contraportada h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:5rem;
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#fff;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff9dc5;
+    border-radius:20px;
+}
+
+/* ==========================
+   PÉTALOS
+========================== */
+
+#petals{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:1;
+}
+
+/* ==========================
+   WELCOME SCREEN
+========================== */
+
+.welcome-screen{
+    position:fixed;
+    inset:0;
+    z-index:9999;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #ffd9e9,
+    #fff8fc
+    );
+
+    transition:1s;
+}
+
+.welcome-screen.hidden{
+    opacity:0;
+    visibility:hidden;
+}
+
+.welcome-content{
+    text-align:center;
+    max-width:700px;
+    padding:40px;
+}
+
+.welcome-content h1{
+    font-family:'Great Vibes',cursive;
+    font-size:6rem;
+    color:#ff5d9e;
+    margin-bottom:20px;
+}
+
+.welcome-content p{
+    font-size:1.3rem;
+    line-height:1.8;
+}
+
+.welcome-content button{
+    margin-top:30px;
+
+    border:none;
+
+    background:#ff5d9e;
+
+    color:white;
+
+    padding:15px 40px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:1.1rem;
+
+    transition:.4s;
+}
+
+.welcome-content button:hover{
+    transform:scale(1.08);
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+nav{
+    position:sticky;
+    top:0;
+
+    z-index:1000;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(12px);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 60px;
+
+    box-shadow:0 5px 25px rgba(0,0,0,.06);
+}
+
+.logo{
+    font-weight:600;
+    color:#ff5d9e;
+    font-size:1.2rem;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:#555;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#222;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:100px 20px;
+
+    position:relative;
+}
+
+.hero h1{
+    font-family:'Great Vibes',cursive;
+    font-size:5.5rem;
+    color:#ff5d9e;
+}
+
+.hero p{
+    margin-top:20px;
+    max-width:700px;
+    line-height:1.8;
+}
+
+/* ==========================
+   LUNA BLEACH
+========================== */
+
+.moon{
+    position:absolute;
+
+    width:280px;
+    height:280px;
+
+    border-radius:50%;
+
+    background:white;
+
+    opacity:.35;
+
+    top:90px;
+    right:10%;
+
+    filter:blur(3px);
+
+    box-shadow:
+    0 0 80px white,
+    0 0 120px white;
+}
+
+/* ==========================
+   TARJETAS
+========================== */
+
+.audio-card,
+.letter-card{
+
+    width:90%;
+    max-width:700px;
+
+    background:white;
+
+    margin-top:35px;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.08);
+
+    position:relative;
+    z-index:10;
+}
+
+.audio-card h3{
+    margin-bottom:20px;
+}
+
+audio{
+    width:100%;
+}
+
+.letter-card h2{
+    color:#222;
+    margin-bottom:15px;
+}
+
+.letter-card button{
+
+    margin-top:25px;
+
+    border:none;
+
+    background:#ff5d9e;
+
+    color:#222;
+
+    padding:14px 30px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+.letter-card button:hover{
+    transform:scale(1.06);
+}
+
+/* ==========================
+   MODAL
+========================== */
+
+.modal{
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.5);
+
+    z-index:99999;
+
+    justify-content:center;
+    align-items:center;
+}
+
+.modal-content{
+
+    background:white;
+
+    width:90%;
+    max-width:700px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    position:relative;
+}
+
+.close-modal{
+
+    position:absolute;
+
+    right:20px;
+    top:15px;
+
+    cursor:pointer;
+
+    font-size:2rem;
+}
+
+/* ==========================
+   CONTADOR
+========================== */
+
+.counter-section{
+
+    text-align:center;
+
+    padding:120px 20px;
+}
+
+.counter-section h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:4rem;
+
+    color:#ff5d9e;
+}
+
+#counter{
+
+    margin-top:30px;
+
+    font-size:1.4rem;
+
+    font-weight:600;
+
+    background:white;
+
+    display:inline-block;
+
+    padding:20px 35px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   REVISTA
+========================== */
+
+.magazine-section{
+
+    padding:100px 0;
+}
+
+.magazine-section h2{
+
+    text-align:center;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:4rem;
+
+    color:#ff5d9e;
+
+    margin-bottom:50px;
+}
+
+#flipbook{
+    width:1000px;
+    height:650px;
+    margin:50px auto;
+    z-index:10;
+    position:relative;
+}
+
+.page{
+    border:1px solid #f3d1df;
+}
+
+.page h2{
+    text-align:center;
+}
+
+.page p{
+    font-size:1.1rem;
+}
+
+.page{
+
+    background:white;
+
+    padding:40px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 0 25px rgba(0,0,0,.08);
+
+    background-image:
+    linear-gradient(
+    rgba(255,255,255,.95),
+    rgba(255,255,255,.95)
+    );
+}
+
+.page h2{
+
+    color:#ff5d9e;
+
+    margin-bottom:20px;
+}
+
+.page p{
+
+    line-height:2;
+
+    white-space:pre-line;
+}
+
+.cover{
+
+    background:
+    linear-gradient(
+    135deg,
+    #ffd3e6,
+    #fff
+    );
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.cover h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:5rem;
+
+    color:#ff5d9e;
+}
+
+.cover p{
+
+    margin-top:15px;
+
+    font-size:1.2rem;
+}
+
+/* ==========================
+   SECCIONES
+========================== */
+
+section[id]{
+
+    padding:120px 20px;
+
+    text-align:center;
+}
+
+section[id] h2{
+
+    color:#ff5d9e;
+
+    margin-bottom:20px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    text-align:center;
+
+    padding:60px 20px;
+
+    color:#666;
+}
+
+/* ==========================
+   MARIPOSAS
+========================== */
+
+.butterfly{
+
+    position:fixed;
+
+    font-size:22px;
+
+    pointer-events:none;
+
+    animation:
+    floatButterfly 15s linear infinite;
+
+    opacity:.5;
+}
+
+@keyframes floatButterfly{
+
+    0%{
+        transform:
+        translateY(100vh)
+        translateX(0);
+    }
+
+    100%{
+        transform:
+        translateY(-120vh)
+        translateX(250px);
+    }
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:1100px){
+
+    #flipbook{
+
+        width:90vw;
+        height:600px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    nav{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        padding:20px;
+    }
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+    }
+
+    .hero h1{
+
+        font-size:3.8rem;
+    }
+
+    .welcome-content h1{
+
+        font-size:4rem;
+    }
+
+    .moon{
+        display:none;
+    }
+
+    #flipbook{
+
+        width:95vw;
+        height:500px;
+    }
+
+    .cover h1{
+
+        font-size:3rem;
+    }
+
+}
+
+@media(max-width:550px){
+
+    #flipbook{
+
+        width:95vw;
+        height:450px;
+    }
+
+    .page{
+
+        padding:20px;
+    }
+
+}
+
+.notes-page{
+
+    padding:100px 20px;
+
+    text-align:center;
+}
+
+.notes-page h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:4rem;
+
+    color:#ff5d9e;
+
+    margin-bottom:20px;
+}
+
+.notes-container{
+
+    max-width:900px;
+
+    margin:auto;
+}
+
+#noteInput{
+
+    width:100%;
+
+    min-height:200px;
+
+    padding:20px;
+
+    border:none;
+
+    border-radius:20px;
+
+    resize:vertical;
+
+    font-size:16px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.08);
+}
+
+#saveNote{
+
+    margin-top:20px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff5d9e;
+
+    color:white;
+
+    cursor:pointer;
+}
+
+#notesList{
+
+    margin-top:30px;
+}
+
+.note-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    margin-bottom:20px;
+
+    text-align:left;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.08);
+
+    white-space:pre-wrap;
+
+    position:relative;
+}
+
+.delete-note{
+
+    position:absolute;
+
+    top:10px;
+    right:10px;
+
+    border:none;
+
+    background:#ff5d9e;
+
+    color:white;
+
+    padding:8px 12px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+/* ==========================
+   BRACKET
+========================== */
+
+.bracket-page{
+
+    padding:100px 20px;
+
+    text-align:center;
+}
+
+.bracket-page h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:4rem;
+
+    color:#ff5d9e;
+
+    margin-bottom:30px;
+}
+
+.creator-box{
+
+    display:flex;
+
+    gap:15px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    margin-bottom:40px;
+}
+
+.creator-box input,
+.creator-box select{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.creator-box button{
+
+    padding:15px 25px;
+
+    border:none;
+
+    border-radius:20px;
+
+    background:#ff5d9e;
+
+    color:white;
+
+    cursor:pointer;
+}
+
+.participant-card{
+
+    background:white;
+
+    padding:20px;
+
+    margin:15px auto;
+
+    max-width:700px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.participant-card input{
+
+    width:100%;
+
+    margin-top:10px;
+
+    padding:12px;
+}
+
+.battle{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    margin-top:50px;
+}
+
+.contestant{
+
+    width:300px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.contestant:hover{
+
+    transform:scale(1.05);
+}
+
+.contestant img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+}
+
+#winnerArea{
+
+    margin-top:50px;
+}
+
+.champion{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    max-width:600px;
+
+    margin:auto;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   NEWS HUB
+========================== */
+
+.news-page{
+
+    padding:100px 20px;
+
+    text-align:center;
+}
+
+.news-page h1{
+
+    font-family:'Great Vibes',cursive;
+
+    color:#ff5d9e;
+
+    font-size:4rem;
+
+    margin-bottom:40px;
+}
+
+.news-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-bottom:40px;
+}
+
+.news-buttons button{
+
+    border:none;
+
+    padding:15px 25px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    background:#ff5d9e;
+
+    color:white;
+
+    transition:.3s;
+}
+
+.news-buttons button:hover{
+
+    transform:scale(1.05);
+}
+
+#newsContainer{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:25px;
+}
+
+.news-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.08);
+}
+
+.news-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+}
+
+.news-card h2{
+
+    padding:20px;
+
+    color:#ff5d9e;
+
+    font-size:1.2rem;
+}
+
+.news-card p{
+
+    padding:0 20px 20px;
+
+    line-height:1.6;
+}
+
+.page img{
+
+    width:100%;
+
+    height:450px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    margin-top:15px;
+}
+
+.page{
+
+    padding:0;
+
+    overflow:hidden;
+}
+
+.page{
+    padding:0;
+    overflow:hidden;
+}
+
+.page img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.page img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+.news-card a{
+
+    display:block;
+
+    margin:20px;
+
+    text-decoration:none;
+
+    background:#ff5d9e;
+
+    color:white;
+
+    padding:12px;
+
+    border-radius:15px;
+}
+#carouselExampleIndicators img{
+
+    width:100%;
+
+    height:auto;
+
+}
+@media(max-width:1000px){
+
+    #flipbook{
+
+        width:95vw;
+        height:70vh;
+    }
+
+}
+.album-card{
+
+    width:90%;
+    max-width:700px;
+
+    background:white;
+
+    margin:40px auto;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.08);
+}
+
+.album-card button{
+
+    margin-top:20px;
+
+    border:none;
+
+    background:#ff5d9e;
+
+    color:white;
+
+    padding:14px 30px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+}
+
+.album-modal-content{
+
+    width:90%;
+
+    max-width:1000px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:25px;
+
+    position:relative;
+}
+
+.close-album{
+
+    position:absolute;
+
+    top:10px;
+
+    right:20px;
+
+    font-size:2rem;
+
+    cursor:pointer;
+
+    z-index:1000;
+}
+
